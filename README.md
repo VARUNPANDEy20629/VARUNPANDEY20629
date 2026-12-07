@@ -15,7 +15,7 @@
 
 ## 👨‍💻 About Me
 
-I'm **Varun Pandey**, a Computer Science & Engineering student with a strong interest in technology and software development. I enjoy turning ideas into working projects, from Java applications to AI-powered web tools, and I practise problem solving every day to sharpen my fundamentals.
+I'm **Varun Pandey**, a Computer Science & Engineering student with a strong interest in technology and Full stack development. I enjoy turning ideas into working projects, from Java applications to AI-powered web tools, and I practise problem solving every day to sharpen my fundamentals.
 
 <div align="center">
 
